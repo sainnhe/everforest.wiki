@@ -8,7 +8,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 ## Code Editor
 
-- [JetBrains](https://plugins.jetbrains.com/plugin/14436-forest-night) by [@jef](https://github.com/jef)
+- [JetBrains](https://plugins.jetbrains.com/plugin/14448-forest-night) by [@jef](https://github.com/jef)
 - [Visual Studio Code](https://github.com/sainnhe/forest-night-vscode) by [@sainnhe](https://github.com/sainnhe)
 
 ## Terminal Emulators
