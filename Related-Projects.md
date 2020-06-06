@@ -20,4 +20,5 @@ This page can be edited by anyone. If you've ported this color scheme to another
 ## Other
 
 - [Alfred](https://github.com/sainnhe/forest-night/tree/master/alfred) by [@mhanberg](https://github.com/mhanberg)
+- [HexChat](https://github.com/sainnhe/forest-night/tree/master/hexchat) by [@jef](https://github.com/jef)
 - [Zsh](https://github.com/sainnhe/forest-night/tree/master/zsh) by [@sainnhe](https://github.com/sainnhe)
