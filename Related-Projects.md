@@ -6,14 +6,18 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 **Note**: The following projects are sorted by alphabet.
 
-## Code Editor
+## IDE
 
 - [JetBrains](https://plugins.jetbrains.com/plugin/14448-forest-night) by [@jef](https://github.com/jef)
+
+## Code Editors
+
+- [Vim](https://github.com/sainnhe/forest-night) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/forest-night-vscode) by [@sainnhe](https://github.com/sainnhe)
 
 ## Terminal Emulators
 
-- [Alacritty](https://github.com/sainnhe/forest-night/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
+- [Alacritty](https://gist.github.com/sainnhe/6432f83181c4520ea87b5211fed27950) by [@sainnhe](https://github.com/sainnhe)
 - [iTerm](https://github.com/sainnhe/forest-night/tree/master/iterm) by [@jef](https://github.com/jef)
 - [Tilix](https://github.com/sainnhe/forest-night/tree/master/tilix) by [@jef](https://github.com/jef)
 
@@ -21,4 +25,4 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 - [Alfred](https://github.com/sainnhe/forest-night/tree/master/alfred) by [@mhanberg](https://github.com/mhanberg)
 - [HexChat](https://github.com/sainnhe/forest-night/tree/master/hexchat) by [@jef](https://github.com/jef)
-- [Zsh](https://github.com/sainnhe/forest-night/tree/master/zsh) by [@sainnhe](https://github.com/sainnhe)
+- [Zsh](https://gist.github.com/sainnhe/775ac546c854626dcbf88f23ff349636) by [@sainnhe](https://github.com/sainnhe)
