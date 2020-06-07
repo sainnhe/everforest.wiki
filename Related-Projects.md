@@ -4,6 +4,8 @@ This wiki page lists some ports of this color scheme for other apps.
 
 This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
 
+Color reference: [forest-night-palette.md](https://gist.github.com/sainnhe/76ab81d348b5523014e764be8252ff45)
+
 **Note**: The following projects are sorted by alphabet.
 
 ## IDE
