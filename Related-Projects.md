@@ -16,6 +16,7 @@ Color reference: [forest-night-palette.md](https://gist.github.com/sainnhe/76ab8
 
 - [Vim](https://github.com/sainnhe/forest-night) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/forest-night-vscode) by [@sainnhe](https://github.com/sainnhe)
+- [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 
 ## Terminal Emulators
 
