@@ -10,7 +10,7 @@ Color reference: [forest-night-palette.md](https://gist.github.com/sainnhe/76ab8
 
 ## IDE
 
-- [JetBrains](https://plugins.jetbrains.com/plugin/14448-forest-night) by [@jef](https://github.com/jef)
+- [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
 
 ## Code Editors
 
@@ -20,11 +20,11 @@ Color reference: [forest-night-palette.md](https://gist.github.com/sainnhe/76ab8
 ## Terminal Emulators
 
 - [Alacritty](https://gist.github.com/sainnhe/6432f83181c4520ea87b5211fed27950) by [@sainnhe](https://github.com/sainnhe)
-- [iTerm](https://github.com/sainnhe/forest-night/tree/master/iterm) by [@jef](https://github.com/jef)
-- [Tilix](https://github.com/sainnhe/forest-night/tree/master/tilix) by [@jef](https://github.com/jef)
+- [iTerm](https://github.com/jef/forest-night-iterm) by [@jef](https://github.com/jef)
+- [Tilix](https://github.com/jef/forest-night-tilix) by [@jef](https://github.com/jef)
 
 ## Other
 
 - [Alfred](https://github.com/sainnhe/forest-night/tree/master/alfred) by [@mhanberg](https://github.com/mhanberg)
-- [HexChat](https://github.com/sainnhe/forest-night/tree/master/hexchat) by [@jef](https://github.com/jef)
+- [HexChat](https://github.com/jef/forest-night-hexchat) by [@jef](https://github.com/jef)
 - [Zsh](https://gist.github.com/sainnhe/775ac546c854626dcbf88f23ff349636) by [@sainnhe](https://github.com/sainnhe)
