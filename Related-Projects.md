@@ -28,4 +28,5 @@ Color reference: [forest-night-palette.md](https://gist.github.com/sainnhe/76ab8
 
 - [Alfred](https://github.com/mhanberg/forest-night-alfred) by [@mhanberg](https://github.com/mhanberg)
 - [HexChat](https://github.com/jef/forest-night-hexchat) by [@jef](https://github.com/jef)
+- [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zsh](https://gist.github.com/sainnhe/775ac546c854626dcbf88f23ff349636) by [@sainnhe](https://github.com/sainnhe)
