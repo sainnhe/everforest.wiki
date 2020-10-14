@@ -6,7 +6,9 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 Color reference: [palette.yml](https://github.com/sainnhe/forest-night/blob/master/palette.yml)
 
-**Note**: The following projects are sorted by alphabet.
+**Note:** The following projects are sorted by lexicographically.
+
+---
 
 ## IDE
 
