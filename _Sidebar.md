@@ -17,6 +17,7 @@
 ## Other
 
 - [Alfred](https://github.com/mhanberg/forest-night-alfred) by [@mhanberg](https://github.com/mhanberg)
+- [Firefox](https://github.com/sainnhe/minimal-functional-fox) by [@sainnhe](https://github.com/sainnhe/)
 - [HexChat](https://github.com/jef/forest-night-hexchat) by [@jef](https://github.com/jef)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zsh](https://gist.github.com/sainnhe/775ac546c854626dcbf88f23ff349636) by [@sainnhe](https://github.com/sainnhe)
