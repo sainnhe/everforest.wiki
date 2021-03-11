@@ -26,6 +26,7 @@ Color reference: [palette.yml](https://github.com/sainnhe/forest-night/blob/mast
 - [iTerm](https://github.com/jef/forest-night-iterm) by [@jef](https://github.com/jef)
 - [Kitty](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Tilix](https://github.com/jef/forest-night-tilix) by [@jef](https://github.com/jef)
+- [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 
 ## Other
 
