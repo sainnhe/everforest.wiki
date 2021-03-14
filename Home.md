@@ -4,7 +4,7 @@ This wiki page lists some ports of this color scheme for other apps.
 
 This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
 
-Color reference: [palette.yml](https://github.com/sainnhe/forest-night/blob/master/palette.yml)
+Color reference: [/autoload/forest_night.vim](https://github.com/sainnhe/forest-night/blob/master/autoload/forest_night.vim)
 
 **Note:** The following projects are sorted by lexicographically.
 
