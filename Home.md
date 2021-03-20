@@ -4,7 +4,7 @@ This wiki page lists some ports of this color scheme for other apps.
 
 This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
 
-Color reference: [/autoload/forest_night.vim](https://github.com/sainnhe/forest-night/blob/master/autoload/forest_night.vim)
+Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everforest/blob/master/autoload/everforest.vim)
 
 **Note:** The following projects are sorted by lexicographically.
 
@@ -16,7 +16,7 @@ Color reference: [/autoload/forest_night.vim](https://github.com/sainnhe/forest-
 
 ## Code Editors
 
-- [Vim](https://github.com/sainnhe/forest-night) by [@sainnhe](https://github.com/sainnhe)
+- [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/forest-night-vscode) by [@sainnhe](https://github.com/sainnhe)
 - [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 
