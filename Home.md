@@ -17,7 +17,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 ## Code Editors
 
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
-- [Visual Studio Code](https://github.com/sainnhe/forest-night-vscode) by [@sainnhe](https://github.com/sainnhe)
+- [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
 - [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 
 ## Terminal Emulators
