@@ -29,6 +29,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Tilix](https://github.com/jef/forest-night-tilix) by [@jef](https://github.com/jef)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
+- [Hyper](https://github.com/tani/hyper-everforest)
 
 ## Other
 
