@@ -41,4 +41,4 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
-- [Zsh](https://gist.github.com/sainnhe/775ac546c854626dcbf88f23ff349636) by [@sainnhe](https://github.com/sainnhe)
+- [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
