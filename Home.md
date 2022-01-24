@@ -2,7 +2,7 @@
 
 This wiki page lists some ports of this color scheme for other apps.
 
-This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
+This page can be edited by anyone. If you ported this color scheme to other apps, feel free to share them here ;)
 
 Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everforest/blob/master/autoload/everforest.vim)
 
