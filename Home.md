@@ -13,6 +13,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 ## IDE
 
 - [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
+- [JetBrains](https://github.com/francma/everforest-jetbrains) by [@francma](https://github.com/francma)
 
 ## Code Editors
 
@@ -27,8 +28,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Hyper](https://github.com/tani/hyper-everforest) by [@tani](https://github.com/tani)
 - [iTerm2](https://github.com/icewind/everforest.iterm2) by [@icewind](https://github.com/icewind)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
-- [Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com
-/sophiabrandt)
+- [Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
 - [WezTerm (dark hard)](https://github.com/iambeingtracked/wezterm-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
