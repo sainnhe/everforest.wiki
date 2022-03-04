@@ -14,6 +14,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 
 - [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
 - [JetBrains](https://github.com/francma/everforest-jetbrains) by [@francma](https://github.com/francma)
+- [Visual Studio 2022](https://github.com/ZachFranzen/Everforest) by [@ZachFranzen](https://github.com/ZachFranzen)
 
 ## Code Editors
 
