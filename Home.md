@@ -44,4 +44,4 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
-- [Slack(https://slack.com)] just copy paste this string into Slack>Preferences>Themes (#2B3339,#3B4252,#7C8377,#1E2327,#445055,#D3C6AA,#83C092,#B67073,#445055,#7C8377) by [itendtostare (https://github.com/itendtostare)]
+- [Slack](https://slack.com) just copy paste this string into Slack>Preferences>Themes (#2B3339,#3B4252,#7C8377,#1E2327,#445055,#D3C6AA,#83C092,#B67073,#445055,#7C8377) by [itendtostare](https://github.com/itendtostare)
