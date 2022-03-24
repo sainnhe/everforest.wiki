@@ -2,7 +2,7 @@
 
 This wiki page lists some ports of this color scheme for other apps.
 
-This page can be edited by anyone. If you ported this color scheme to other apps, feel free to share them here ;)
+This page can be edited by anyone. If you ported this color scheme to another app, feel free to share it here ;)
 
 Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everforest/blob/master/autoload/everforest.vim)
 
@@ -12,15 +12,15 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 
 ## IDE
 
-- [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
 - [JetBrains](https://github.com/francma/everforest-jetbrains) by [@francma](https://github.com/francma)
+- [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
 - [Visual Studio 2022](https://github.com/ZachFranzen/Everforest) by [@ZachFranzen](https://github.com/ZachFranzen)
 
 ## Code Editors
 
+- [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
-- [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 
 ## Terminal Emulators
 
@@ -38,10 +38,10 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 ## Other
 
 - [Alfred](https://github.com/mhanberg/forest-night-alfred) by [@mhanberg](https://github.com/mhanberg)
-- [btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
+- [Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Element](https://github.com/iambeingtracked/element-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
+- [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
-- [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
