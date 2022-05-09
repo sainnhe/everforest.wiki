@@ -34,6 +34,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
 - [WezTerm (dark hard)](https://github.com/iambeingtracked/wezterm-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
+- [xfce4-terminal (medium dark)](https://gist.github.com/anka4/0898df5af4537995e032cd5b8011b0d4) by [@anka4](https://github.com/anka4)
 
 ## Other
 
