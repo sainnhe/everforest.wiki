@@ -46,4 +46,5 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
+- [Zathura](https://github.com/iambeingtracked/zathura-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
