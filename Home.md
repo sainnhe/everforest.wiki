@@ -43,6 +43,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Element](https://github.com/iambeingtracked/element-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
+- [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
