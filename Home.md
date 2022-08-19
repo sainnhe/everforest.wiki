@@ -50,3 +50,4 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zathura](https://github.com/iambeingtracked/zathura-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
+- [Slack](https://gist.github.com/kmkinney/c548723ec31f15bf1c30917603f1cc7f) by [@kmkinney](https://github.com/kmkinney)
