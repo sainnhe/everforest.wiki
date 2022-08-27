@@ -49,4 +49,5 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [Xresources](https://github.com/jef/forest-night-xresources) by [@jef](https://github.com/jef)
 - [Zathura](https://github.com/iambeingtracked/zathura-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)
+- [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
