@@ -26,6 +26,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 ## Terminal Emulators
 
 - [Alacritty](https://gist.github.com/sainnhe/6432f83181c4520ea87b5211fed27950) by [@sainnhe](https://github.com/sainnhe)
+- [Foot](https://gist.github.com/jakesco/c9b11f362f4ae0251ba2ca99a4e1e005) by [@jakesco](https://github.com/jakesco)
 - [Gnome Terminal](https://github.com/em3n/Everforest-GnomeTerminal) by [@em3n](https://github.com/em3n)
 - [Hyper](https://github.com/tani/hyper-everforest) by [@tani](https://github.com/tani)
 - [iTerm2](https://github.com/icewind/everforest.iterm2) by [@icewind](https://github.com/icewind)
