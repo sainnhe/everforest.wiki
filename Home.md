@@ -21,7 +21,7 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
-- [Emacs](https://github.com/theory-of-everything/everforest-theme) by [@Theory_of_Everything](https://github.com/Theory-of-Everything)
+- [Emacs](https://git.sr.ht/~theorytoe/everforest-emacs) by [@Theory_of_Everything](https://github.com/Theory-of-Everything) ((mirror)[https://codeberg.org/TheoryToE/everforest-emacs])
 
 ## Terminal Emulators
 
