@@ -52,3 +52,6 @@ Color reference: [/autoload/everforest.vim](https://github.com/sainnhe/everfores
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
+- [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
+- [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
+
