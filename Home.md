@@ -38,13 +38,20 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [xfce4-terminal (medium dark)](https://gist.github.com/anka4/0898df5af4537995e032cd5b8011b0d4) by [@anka4](https://github.com/anka4)
 
+## Web Browsers
+
+- [Chrome](https://github.com/talwat/dotfiles/tree/main/macOS/everforest/chrome/everforest) by [@talwat](https://github.com/talwat/)
+- [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-dark-official/) by [@sainnhe](https://github.com/sainnhe/)
+- [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-medium-dark/) by [@talwat](https://github.com/talwat/)
+
 ## Other
 
 - [Alfred](https://github.com/mhanberg/forest-night-alfred) by [@mhanberg](https://github.com/mhanberg)
-- [Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked) (No longer needed as the theme was merged into btop)
+- ~~[Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)~~ (No longer needed as the theme was merged into btop)
+- [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
-- [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
+- [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
@@ -53,6 +60,3 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
-- [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
-- [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
-
