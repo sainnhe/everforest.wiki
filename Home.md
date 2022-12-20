@@ -53,6 +53,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
+- [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
