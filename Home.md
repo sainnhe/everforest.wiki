@@ -19,6 +19,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 ## Code Editors
 
+- [Doom Emacs](https://github.com/Cardoso1994/doom-everforest-theme) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
