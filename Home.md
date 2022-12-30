@@ -59,6 +59,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
+- [Polybar](https://github.com/3rfaan/dotfiles/blob/main/asus/polybar/config.ini) by [@3rfaan](https://github.com/3rfaan)
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [Xresources](https://github.com/jef/everforest-xresources) by [@jef](https://github.com/jef)
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
