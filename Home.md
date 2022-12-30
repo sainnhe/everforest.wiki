@@ -53,6 +53,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
+- [i3 / i3-gaps](https://github.com/3rfaan/dotfiles/blob/main/asus/i3/config) by [@3rfaan](https://github.com/3rfaan)
 - [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
 - [GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
