@@ -36,7 +36,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
-- [WezTerm](https://github.com/frdwin/Everforest-Wezterm) by [frdwin](https://github.com/frdwin/)
+- [WezTerm](https://github.com/frdwin/everforest-for-wezterm) by [frdwin](https://github.com/frdwin/)
 - [WezTerm (dark hard)](https://git.sr.ht/~maksim/wezterm-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [xfce4-terminal (medium dark)](https://gist.github.com/anka4/0898df5af4537995e032cd5b8011b0d4) by [@anka4](https://github.com/anka4)
