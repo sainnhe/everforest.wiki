@@ -14,7 +14,6 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 - [Gnome Builder](https://github.com/ghostcrafter551/everforest-gnome-builder) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [JetBrains](https://github.com/francma/everforest-jetbrains) by [@francma](https://github.com/francma)
-- [JetBrains](https://github.com/jef/forest-night-jetbrains) by [@jef](https://github.com/jef)
 - [Visual Studio 2022](https://github.com/ZachFranzen/Everforest) by [@ZachFranzen](https://github.com/ZachFranzen)
 
 ## Code Editors
