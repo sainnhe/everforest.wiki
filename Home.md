@@ -23,6 +23,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
 - [Emacs](https://git.sr.ht/~theorytoe/everforest-theme) by [@TheoryToE](https://github.com/Theory-of-Everything) ([mirror](https://codeberg.org/TheoryToE/everforest-emacs))
+- [Replit](https://replit.com/theme/@talwat321/everforest) by [@talwat](https://github.com/talwat/)
 
 ## Terminal Emulators
 
