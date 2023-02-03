@@ -21,7 +21,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Doom Emacs](https://github.com/Cardoso1994/doom-everforest-theme) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Emacs](https://git.sr.ht/~theorytoe/everforest-theme) by [@TheoryToE](https://github.com/Theory-of-Everything) ([mirror](https://codeberg.org/TheoryToE/everforest-emacs))
 - [Replit](https://replit.com/theme/@talwat321/everforest) by [@talwat](https://github.com/talwat/)
-- [TextMate/Sublime Text](https://github.com/mhanberg/forest-night-textmate) by [@mhanberg](https://github.com/mhanberg)
+- [TextMate/Sublime Text](https://github.com/mhanberg/everforest-textmate) by [@mhanberg](https://github.com/mhanberg)
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
 
@@ -49,7 +49,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 ## Other
 
-- [Alfred](https://github.com/mhanberg/forest-night-alfred) by [@mhanberg](https://github.com/mhanberg)
+- [Alfred](https://github.com/mhanberg/everforest-alfred) by [@mhanberg](https://github.com/mhanberg)
 - ~~[Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)~~ (No longer needed as the theme was merged into btop)
 - [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
