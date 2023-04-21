@@ -53,6 +53,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - ~~[Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)~~ (No longer needed as the theme was merged into btop)
 - [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
 - [Cursors](https://github.com/talwat/everforest-cursors) by [@talwat](https://github.com/talwat)
+- [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [i3 / i3-gaps](https://github.com/3rfaan/dotfiles/blob/main/asus/i3/config) by [@3rfaan](https://github.com/3rfaan)
