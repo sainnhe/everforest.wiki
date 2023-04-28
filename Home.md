@@ -46,6 +46,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Chrome](https://github.com/talwat/dotfiles/tree/main/macOS/everforest/chrome/everforest) by [@talwat](https://github.com/talwat/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-dark-official/) by [@sainnhe](https://github.com/sainnhe/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-medium-dark/) by [@talwat](https://github.com/talwat/)
+- [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-spectrum-dark-soft) by [@eaheen](https://github.com/eaheen/)
 
 ## Other
 
