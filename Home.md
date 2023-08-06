@@ -41,6 +41,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [WezTerm (dark hard)](https://git.sr.ht/~maksim/wezterm-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [Xfce4-Terminal](https://github.com/toabr/everforest-xfce4-terminal) by [@toabr](https://github.com/toabr)
+- [Tilix](https://github.com/spacefall/everforest-tilix) by [@spacefall](https://github.com/spacefall)
 
 ## Web Browsers
 
