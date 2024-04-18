@@ -40,7 +40,6 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
 - [Tilix](https://github.com/spacefall/everforest-tilix) by [@spacefall](https://github.com/spacefall)
 - [WezTerm](https://github.com/frdwin/everforest-for-wezterm) by [@frdwin](https://github.com/frdwin/)
-- [WezTerm (dark hard)](https://git.sr.ht/~maksim/wezterm-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [Xfce4-Terminal](https://github.com/toabr/everforest-xfce4-terminal) by [@toabr](https://github.com/toabr)
 
