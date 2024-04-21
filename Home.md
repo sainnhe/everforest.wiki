@@ -70,6 +70,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [SearXNG](https://github.com/isaac-8601/searxng-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [tmux](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.tmux.conf) by [@talwat](https://github.com/talwat)
+- [tmux-plugin](https://github.com/TanglingTreats/tmux-everforest) by [@TanglingTreats](https://github.com/TanglingTreats)
 - [Xresources](https://github.com/jef/everforest-xresources) by [@jef](https://github.com/jef)
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
