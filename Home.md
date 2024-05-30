@@ -38,11 +38,11 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
+- [MobaXterm](https://gist.github.com/broot5/1d9d5ea97ef6e7cf48a31bd45e47e771)
 - [Tilix](https://github.com/spacefall/everforest-tilix) by [@spacefall](https://github.com/spacefall)
 - [WezTerm](https://github.com/frdwin/everforest-for-wezterm) by [@frdwin](https://github.com/frdwin/)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [Xfce4-Terminal](https://github.com/toabr/everforest-xfce4-terminal) by [@toabr](https://github.com/toabr)
-- [MobaXterm](https://gist.github.com/broot5/1d9d5ea97ef6e7cf48a31bd45e47e771)
 
 ## Web Browsers
 
