@@ -42,6 +42,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [WezTerm](https://github.com/frdwin/everforest-for-wezterm) by [@frdwin](https://github.com/frdwin/)
 - [Windows Terminal](https://gist.github.com/suppayami/7d427d116b97564d1c565a7aed092d08)
 - [Xfce4-Terminal](https://github.com/toabr/everforest-xfce4-terminal) by [@toabr](https://github.com/toabr)
+- [MobaXterm](https://gist.github.com/broot5/1d9d5ea97ef6e7cf48a31bd45e47e771)
 
 ## Web Browsers
 
