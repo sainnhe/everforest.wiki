@@ -66,6 +66,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - ~~[GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)~~ (Archived and out-of-date)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
+- [Nitter](https://github.com/isaac-8601/nitter-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Polybar](https://github.com/3rfaan/dotfiles/blob/main/polybar/config.ini) by [@3rfaan](https://github.com/3rfaan)
 - [ProtonMail/Drive/Calendar](https://github.com/isaac-8601/proton-everforest) by [@isaac-8601](https://github.com/isaac-8601)
