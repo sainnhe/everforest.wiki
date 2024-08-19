@@ -76,7 +76,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [tmux](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.tmux.conf) by [@talwat](https://github.com/talwat)
 - [tmux-plugin](https://github.com/TanglingTreats/tmux-everforest) by [@TanglingTreats](https://github.com/TanglingTreats)
 - [Xresources](https://github.com/jef/everforest-xresources) by [@jef](https://github.com/jef)
-- [Youtube] (https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin] (https://github.com/mel4tonin)
+- [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
