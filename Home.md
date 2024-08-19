@@ -51,6 +51,13 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-medium-dark/) by [@talwat](https://github.com/talwat/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/everforest-spectrum-dark-soft) by [@aaheen](https://github.com/aaheen/)
 
+## Website Themes
+
+- [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
+- [Nitter](https://github.com/isaac-8601/nitter-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
+- [ProtonMail/Drive/Calendar](https://github.com/isaac-8601/proton-everforest) by [@isaac-8601](https://github.com/isaac-8601)
+- [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
+
 ## Other
 
 - [Alfred](https://github.com/mhanberg/everforest-alfred) by [@mhanberg](https://github.com/mhanberg)
@@ -59,24 +66,20 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Cursors](https://github.com/talwat/everforest-cursors) by [@talwat](https://github.com/talwat)
 - [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [dotfiles](https://github.com/Tripp1e/dotfiles) by [@Tripple](https://github.com/Tripp1e/)
-- [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [i3 / i3-gaps](https://github.com/3rfaan/dotfiles/blob/main/i3/config) by [@3rfaan](https://github.com/3rfaan)
 - [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
 - ~~[GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)~~ (Archived and out-of-date)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
-- [Nitter](https://github.com/isaac-8601/nitter-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Polybar](https://github.com/3rfaan/dotfiles/blob/main/polybar/config.ini) by [@3rfaan](https://github.com/3rfaan)
-- [ProtonMail/Drive/Calendar](https://github.com/isaac-8601/proton-everforest) by [@isaac-8601](https://github.com/isaac-8601)
 - [Redlib/Libreddit](https://github.com/isaac-8601/redlib-everforest) by [@isaac-8601](https://github.com/isaac-8601)
 - [SearXNG](https://github.com/isaac-8601/searxng-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [tmux](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.tmux.conf) by [@talwat](https://github.com/talwat)
 - [tmux-plugin](https://github.com/TanglingTreats/tmux-everforest) by [@TanglingTreats](https://github.com/TanglingTreats)
 - [Xresources](https://github.com/jef/everforest-xresources) by [@jef](https://github.com/jef)
-- [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
 - [Zathura](https://git.sr.ht/~maksim/zathura-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Zellij](https://github.com/ghostcrafter551/everforest-dark-zellij) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
