@@ -35,8 +35,8 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Hyper](https://github.com/tani/hyper-everforest) by [@tani](https://github.com/tani)
 - [iTerm2](https://github.com/icewind/everforest.iterm2) by [@icewind](https://github.com/icewind)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
-- [Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)
-- [Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)
+- ~~[Kitty (medium dark)](https://gist.github.com/sophiabrandt/f013c5980b5f89cd068d8f7f47da2e1c) by [@sophiabrandt](https://github.com/sophiabrandt)~~ (Theme merged into kitty, just write kitten themes)
+- ~~[Kitty (medium light)](https://gist.github.com/sophiabrandt/da7ab58c3ac5e9283e98ba555329f535) by [@sophiabrandt](https://github.com/sophiabrandt)~~
 - [Konsole](https://store.kde.org/c/1638326) by [@sainnhe](https://github.com/sainnhe)
 - [MobaXterm](https://gist.github.com/broot5/1d9d5ea97ef6e7cf48a31bd45e47e771)
 - [Tilix](https://github.com/spacefall/everforest-tilix) by [@spacefall](https://github.com/spacefall)
