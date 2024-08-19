@@ -54,6 +54,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 ## Website Themes
 
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
+- [Monkeytype](https://monkeytype.com?customTheme=eyJjIjpbIiMyZDM1M2IiLCIjYTdjMDgwIiwiI2E3YzA4MCIsIiM5ZGE5YTAiLCIjMjMyYTJlIiwiI2QzYzZhYSIsIiNlNjdlODAiLCIjNTQzYTQ4IiwiI2U2N2U4MCIsIiM1NDNhNDgiXSwiaSI6IiIsInMiOiJjb3ZlciIsImYiOlswLDEsMSwxXX0=) by [@mel4tonin](https://github.com/mel4tonin)
 - [Nitter](https://github.com/isaac-8601/nitter-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
 - [ProtonMail/Drive/Calendar](https://github.com/isaac-8601/proton-everforest) by [@isaac-8601](https://github.com/isaac-8601)
 - [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
