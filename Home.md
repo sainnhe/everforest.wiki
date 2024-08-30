@@ -26,6 +26,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Vim](https://github.com/sainnhe/everforest) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/everforest-vscode) by [@sainnhe](https://github.com/sainnhe)
 - [Micro](https://github.com/atomashevic/everforest-micro) by [@atomashevic](https://github.com/atomashevic)
+- [Kakoune](https://codeberg.org/jdugan6240/everforest.kak) by [@jdugan6240](https://github.com/jdugan6240)
 
 ## Terminal Emulators
 
