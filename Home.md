@@ -19,7 +19,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 ## Code Editors
 
 - [Doom Emacs](https://github.com/Cardoso1994/doom-everforest-theme) by [@Cardoso1994](https://github.com/Cardoso1994)
-- [Emacs](https://git.sr.ht/~theorytoe/everforest-theme) by [@TheoryToE](https://github.com/Theory-of-Everything) ([mirror](https://codeberg.org/TheoryToE/everforest-emacs))
+- [Emacs](https://github.com/Theory-of-Everything) by [@TheoryToE](https://github.com/theory-of-everything)
 - [Neovim (Lua port)](https://github.com/neanias/everforest-nvim) by [@neanias](https://github.com/neanias)
 - [Replit](https://replit.com/theme/@talwat321/everforest) by [@talwat](https://github.com/talwat/)
 - [TextMate/Sublime Text](https://github.com/mhanberg/everforest-textmate) by [@mhanberg](https://github.com/mhanberg)
