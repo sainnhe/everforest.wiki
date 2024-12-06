@@ -57,8 +57,8 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
 - [Monkeytype](https://monkeytype.com?customTheme=eyJjIjpbIiMyZDM1M2IiLCIjYTdjMDgwIiwiI2E3YzA4MCIsIiM5ZGE5YTAiLCIjMjMyYTJlIiwiI2QzYzZhYSIsIiNlNjdlODAiLCIjNTQzYTQ4IiwiI2U2N2U4MCIsIiM1NDNhNDgiXSwiaSI6IiIsInMiOiJjb3ZlciIsImYiOlswLDEsMSwxXX0=) by [@mel4tonin](https://github.com/mel4tonin)
-- [Nitter](https://github.com/isaac-8601/nitter-everforest) by [@isaac-8601](https://github.com/isaac-8601) 
-- [ProtonMail/Drive/Calendar](https://github.com/isaac-8601/proton-everforest) by [@isaac-8601](https://github.com/isaac-8601)
+- [Nitter](https://github.com/cozy-isaac/nitter-everforest) by [@cozy-isaac](https://github.com/cozy-isaac) 
+- [ProtonMail/Drive/Calendar](https://github.com/cozy-isaac/proton-everforest) by [@cozy-isaac](https://github.com/cozy-isaac)
 - [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
 
 ## Other
@@ -77,8 +77,8 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
 - [Obsidian](https://github.com/kepano/obsidian-minimal/releases/tag/5.2.8) by [@kepano](https://github.com/kepano)
 - [Polybar](https://github.com/3rfaan/dotfiles/blob/main/polybar/config.ini) by [@3rfaan](https://github.com/3rfaan)
-- [Redlib/Libreddit](https://github.com/isaac-8601/redlib-everforest) by [@isaac-8601](https://github.com/isaac-8601)
-- [SearXNG](https://github.com/isaac-8601/searxng-everforest) by [@isaac-8601](https://github.com/isaac-8601)
+- [Redlib/Libreddit](https://github.com/cozy-isaac/redlib-everforest) by [@cozy-isaac](https://github.com/cozy-isaac)
+- [SearXNG](https://github.com/cozy-isaac/searxng-everforest) by [@cozy-isaac](https://github.com/cozy-isaac)
 - [Shiki.js](https://shiki.style/) by [@serdonke](https://github.com/serdonke)
 - [Slack](https://github.com/itendtostare/everforest-slack) by [@itendtostare](https://github.com/itendtostare)
 - [tmux](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.tmux.conf) by [@talwat](https://github.com/talwat)
