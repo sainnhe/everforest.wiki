@@ -65,7 +65,8 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 - [Alfred](https://github.com/mhanberg/everforest-alfred) by [@mhanberg](https://github.com/mhanberg)
 - ~~[Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)~~ (No longer needed as the theme was merged into btop)
-- [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.config/colorls/dark_colors.yaml)
+- [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
+- [ComfyUI](https://github.com/Ilonis/everforest-ComfyUI) by [@ilonis](https://github.com/ilonis)
 - [Cursors](https://github.com/talwat/everforest-cursors) by [@talwat](https://github.com/talwat)
 - [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [dotfiles](https://github.com/Tripp1e/dotfiles) by [@Tripple](https://github.com/Tripp1e/)
