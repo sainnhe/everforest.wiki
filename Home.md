@@ -10,6 +10,9 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 ---
 
+## NixOS
+- [NixOS Everforest Theme](https://codeberg.org/fwinter/everforest-nix) by [@fwinter](https://codeberg.org/fwinter)
+
 ## IDE
 
 - [Gnome Builder](https://github.com/ghostcrafter551/everforest-gnome-builder) by [@ghostcrafter551](https://github.com/ghostcrafter551)
