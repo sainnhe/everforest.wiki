@@ -77,6 +77,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [i3 / i3-gaps](https://github.com/3rfaan/dotfiles/blob/main/i3/config) by [@3rfaan](https://github.com/3rfaan)
 - [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
+- [GTK](https://github.com/Fausto-Korpsvart/Everforest-GTK-Theme) by [@Fausto-Korpsvart](https://github.com/Fausto-Korpsvart/)
 - ~~[GTK](https://github.com/Theory-of-Everything/everforest-gtk) by [@Theory-of-Everything](https://github.com/Theory-of-Everything)~~ (Archived and out-of-date)
 - [KDE](https://github.com/Serge2702/KDE-Everforest.git) by [@Serge2702](https://github.com/Serge2702)
 - [Libadwaita](https://raw.githubusercontent.com/GradienceTeam/Community/next/curated/everforest.json) via [Gradience](https://github.com/GradienceTeam/Gradience) (also available in the explore tab) by [@ghostcrafter551](https://github.com/ghostcrafter551)
