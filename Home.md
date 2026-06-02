@@ -21,6 +21,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 ## Code Editors
 
+- [CotEditor](https://github.com/VasylRomanets/everforest-coteditor) by [@VasylRomanets](https://github.com/VasylRomanets)
 - [Doom Emacs](https://github.com/Cardoso1994/doom-everforest-theme) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Emacs](https://github.com/Theory-of-Everything) by [@TheoryToE](https://github.com/theory-of-everything)
 - [Neovim (Lua port)](https://github.com/neanias/everforest-nvim) by [@neanias](https://github.com/neanias)
