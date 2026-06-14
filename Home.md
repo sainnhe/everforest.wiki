@@ -21,7 +21,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 
 ## Code Editors
 
-- [CotEditor](https://github.com/VasylRomanets/everforest-coteditor) by [@VasylRomanets](https://github.com/VasylRomanets)
+- [CotEditor](https://github.com/vasylromanets/everforest-coteditor) by [@VasylRomanets](https://github.com/vasylromanets)
 - [Doom Emacs](https://github.com/Cardoso1994/doom-everforest-theme) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Emacs](https://github.com/Theory-of-Everything) by [@TheoryToE](https://github.com/theory-of-everything)
 - [Neovim (Lua port)](https://github.com/neanias/everforest-nvim) by [@neanias](https://github.com/neanias)
@@ -69,6 +69,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 ## Other
 
 - [Alfred](https://github.com/mhanberg/everforest-alfred) by [@mhanberg](https://github.com/mhanberg)
+- [bat](https://github.com/vasylromanets/everforest-bat) by [@VasylRomanets](https://github.com/vasylromanets)
 - ~~[Btop](https://github.com/iambeingtracked/btop-everforest) by [@iambeingtracked](https://github.com/iambeingtracked)~~ (No longer needed as the theme was merged into btop)
 - [Calibre](https://gist.github.com/morph626/76dbe01a7e245ca6e6d67c5ca76bf953) by [@morph626](https://github.com/morph626)
 - [colorls](https://github.com/talwat/dotfiles/blob/main/macOS/everforest/.config/colorls/dark_colors.yaml) by [@talwat](https://github.com/talwat)
