@@ -65,6 +65,7 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Nitter](https://github.com/cozy-isaac/nitter-everforest) by [@cozy-isaac](https://github.com/cozy-isaac) 
 - [ProtonMail/Drive/Calendar](https://github.com/cozy-isaac/proton-everforest) by [@cozy-isaac](https://github.com/cozy-isaac)
 - [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
+- [Gitea](https://github.com/sainnhe/gitea-themes) by [@sainnhe](https://github.com/sainnhe)
 
 ## Other
 
@@ -77,7 +78,6 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 - [Cursors](https://github.com/talwat/everforest-cursors) by [@talwat](https://github.com/talwat)
 - [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [dotfiles](https://github.com/Tripp1e/dotfiles) by [@Tripple](https://github.com/Tripp1e/)
-- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [i3 / i3-gaps](https://github.com/3rfaan/dotfiles/blob/main/i3/config) by [@3rfaan](https://github.com/3rfaan)
 - [Insomnia](https://github.com/talwat/insomnia-plugin-everforest-theme) by [@talwat](https://github.com/talwat)
 - [GTK](https://github.com/Fausto-Korpsvart/Everforest-GTK-Theme) by [@Fausto-Korpsvart](https://github.com/Fausto-Korpsvart/)
