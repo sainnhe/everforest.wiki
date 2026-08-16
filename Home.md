@@ -61,11 +61,11 @@ Color reference: see [palette.md](https://github.com/sainnhe/everforest/blob/mas
 ## Website Themes
 
 - [Element](https://git.sr.ht/~maksim/element-everforest) by [~maksim](https://git.sr.ht/~maksim/)
+- [Gitea](https://github.com/sainnhe/gitea-themes) by [@sainnhe](https://github.com/sainnhe)
 - [Monkeytype](https://monkeytype.com?customTheme=eyJjIjpbIiMyZDM1M2IiLCIjYTdjMDgwIiwiI2E3YzA4MCIsIiM5ZGE5YTAiLCIjMjMyYTJlIiwiI2QzYzZhYSIsIiNlNjdlODAiLCIjNTQzYTQ4IiwiI2U2N2U4MCIsIiM1NDNhNDgiXSwiaSI6IiIsInMiOiJjb3ZlciIsImYiOlswLDEsMSwxXX0=) by [@mel4tonin](https://github.com/mel4tonin)
 - [Nitter](https://github.com/cozy-isaac/nitter-everforest) by [@cozy-isaac](https://github.com/cozy-isaac) 
 - [ProtonMail/Drive/Calendar](https://github.com/cozy-isaac/proton-everforest) by [@cozy-isaac](https://github.com/cozy-isaac)
 - [Youtube](https://github.com/mel4tonin/everforest-youtube) by [@mel4tonin](https://github.com/mel4tonin)
-- [Gitea](https://github.com/sainnhe/gitea-themes) by [@sainnhe](https://github.com/sainnhe)
 
 ## Other
 
